@@ -1,0 +1,20 @@
+/* Tomorrow's Changelog: retro-futurist sunset. Indigo night, amber + magenta accents (dark); warm paper (light). */
+:root{
+  --theme:#fbf6ee;--entry:#fffdf8;--primary:#2a1440;--secondary:#6b5a78;
+  --tertiary:#efe5f2;--content:#2b2233;--code-block-bg:#1d1030;--code-bg:#f3e8f3;--border:#e6d8e8;
+  --tc-a:#c2410c;--tc-b:#be185d;
+}
+:root[data-theme="dark"]{
+  --theme:#150c27;--entry:#1f1236;--primary:#fff1e0;--secondary:#b9a6cf;
+  --tertiary:#2a1a46;--content:#eadff3;--code-block-bg:#120a22;--code-bg:#2a1a46;--border:#34214f;
+  --tc-a:#ffb45a;--tc-b:#ff5ea0;
+}
+.logo a,.post-title,.entry-header h2,.post-content h2,.post-content h3{font-family:"Chakra Petch","Space Grotesk",system-ui,sans-serif;letter-spacing:.01em}
+.logo a{background:linear-gradient(90deg,var(--tc-a),var(--tc-b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.post-content a{color:var(--tc-a);box-shadow:0 1px 0 var(--tc-b)}
+#menu a:hover,#menu .active{color:var(--tc-a)}
+.post-content h2{padding-bottom:.25rem;border-bottom:2px solid;border-image:linear-gradient(90deg,var(--tc-a),var(--tc-b),transparent) 1}
+.post-content blockquote{border-inline-start:4px solid var(--tc-b);background:var(--tertiary);padding:.6rem 1rem;border-radius:6px}
+.footnotes{font-size:.88em;color:var(--secondary)}
+.tc-spec{margin:0 0 1.25rem;padding:.65rem 1rem;border:1px dashed var(--tc-b);border-radius:8px;font-size:.9rem;color:var(--secondary)}
+.tc-spec strong{color:var(--tc-a)}
